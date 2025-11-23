@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoreboard - secXplore</title>
+    <link rel="stylesheet" href="leaderboard.css">
+</head>
+<body>
+    <!-- Cyber Grid Background -->
+    <div class="cyber-grid"></div>
+    
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <span>logo</span>
+                <span>secXplore</span>
+            </div>
+            <div class="nav-links">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="challenge.html" class="nav-link">Challenges</a>
+                <a href="leaderboard.html" class="nav-link">Scoreboard</a>
+
+                <div class="nav-user-area">
+                    <!-- โหมด guest -->
+                    <a href="login.html" class="nav-link sign-in-btn" id="navSignInBtn">
+                        Sign In
+                    </a>
+
+                    <!-- โหมดที่ล็อกอินแล้ว -->
+                    <a href="profile.html" class="nav-link profile-pill" id="navProfileBtn" style="display:none">
+                        <img src="" alt="avatar" class="nav-avatar" id="navAvatar">
+                        <span id="navUsername">@user</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Leaderboard Header -->
+        <div class="leaderboard-header">
+            <h1 class="page-title">🏆 Scoreboard</h1>
+            <p class="subtitle">Ranked by points</p>
+        </div>
+
+        <!-- Podium Section -->
+        <div class="podium-container">
+        </div>
+
+        <!-- Full Leaderboard -->
+        <div class="leaderboard-container">
+            <!-- Current Rank Widget (Top Right Corner) -->
+            <div class="current-rank-widget">
+                <div class="rank-widget-header">Current Rank</div>
+                <div class="rank-widget-number">42</div>
+            </div>
+
+            <div class="leaderboard-controls">
+                <div class="filter-buttons">
+                    <button class="filter-btn active">All Time</button>
+                    <button class="filter-btn">This Week</button>
+                    <button class="filter-btn">This Month</button>
+                </div>
+            </div>
+
+            <div class="leaderboard-list" id="leaderboardList">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="leaderboard.js"></script>
+</body>
+</html>
